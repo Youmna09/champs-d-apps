@@ -1,0 +1,1 @@
+Pour installer Ruby (nécesaire pour Jekyll)  :https://www.ruby-lang.org/fr/documentation/installation/#rubyinstaller 

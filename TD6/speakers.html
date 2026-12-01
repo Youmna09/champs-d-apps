@@ -5,8 +5,14 @@ title: Intervenants
 <section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Intervenants</h1><p class="lead mb-0">Découvrez les personnes qui participeront à cette journée.</p></div></section>
 <section class="container py-5">
   <div class="row g-3">
-    <!-- TODO 1 : parcourir site.data.speakers -->
-    <!-- TODO 2 : afficher chaque intervenant avec l'include speaker-card.html -->
-    <div class="col-12"><div class="alert alert-info">À compléter pendant le TP : afficher ici tous les intervenants.</div></div>
+    {%if site.data.speakers%}
+      {%for speaker in site.data.speakers%}
+        <div class="col-md-4">
+          {% include speaker-card.html speaker=speaker %}
+        </div>
+      {%endfor%}
+    {%else %}
+        <div class="col-12"><div class="alert alert-info">Aucun intervenant est encore annoncé.</div></div>
+    {%endif%}    
   </div>
 </section>
