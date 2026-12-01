@@ -18,3 +18,10 @@
   role: "Enseignante-chercheuse"
   topic: "Multimédia interactif"
   bio: "Elle s'intéresse aux interfaces immersives et aux nouvelles formes d'interaction."
+
+- id: youmna-ahamedali
+  name: "Youmna Ahamed Ali"
+  affiliation: "Université Lumière Lyon 2"
+  role: "Etudiante"
+  topic: "Enseignement"
+  bio: "Bonjour !"
