@@ -1,0 +1,8 @@
+<!-- TODO : transformer ce bloc en carte réutilisable.
+     La donnée de l'intervenant est transmise avec include speaker-card.html speaker=speaker -->
+<div class="speaker-card">
+  <h3 class="h5 section-title">{{ include.speaker.name }}</h3>
+  <p class="mb-1">{{ include.speaker.role }}</p>
+  <p class="text-secondary mb-1">{{ include.speaker.affiliation }}</p>
+  <span class="badge kind-badge">{{ include.speaker.topic }}</span>
+</div>
