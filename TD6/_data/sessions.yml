@@ -14,7 +14,7 @@
   kind: "pleniere"
   talks:
     - title: "Reconstruction 3D à partir d'images"
-      speaker: alice-martint
+      speaker: alice-martin
 
 - time: "10:10"
   end: "10:30"
