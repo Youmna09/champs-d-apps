@@ -1,0 +1,33 @@
+    <article class="session-card">
+      <div class="d-flex flex-column flex-md-row gap-3">
+
+        <div class="session-time">
+          {{include.session.time}} - {{include.session.end}}
+        </div>
+
+        <div class="flex-grow-1">
+
+          <h2 class="h5 section-title">
+            {{include.session.title}}
+          </h2>
+
+          <p class="text-secondary small">
+            {{include.session.room}}
+          </p>
+            
+                {% for talk in include.session.talks %}
+                    <div class="border-top pt-2 mt-2"> 
+                    {{talk.title}}
+                    {% assign speaker = site.data.speakers | where: "id", talk.speaker | first %}
+                    
+                    {% if speaker %}
+                       - {{speaker.name}}
+                    {% else %}
+                        <p style="color: red;">Intervenant à préciser</p>
+                    {% endif %}
+                    </div>
+                {% endfor %}
+            
+        </div>
+      </div>
+    </article>
