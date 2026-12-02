@@ -42,3 +42,10 @@
   talks:
     - title: "Projets image et multimédia du Master CIM"
       speaker: claire-durand
+
+- time: "16:00"
+  end: "18:00"
+  title: "Banquet"
+  room: "Bâtiment C"
+  kind: "pause"
+  talks: []
